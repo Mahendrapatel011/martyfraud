@@ -1,0 +1,16 @@
+{
+  "name": "marty-fraud-alert",
+  "version": "1.0.0",
+  "description": "Public Warning Alert Website: Marty is a fraud - do not give payments",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx -y serve . -l 3000"
+  },
+  "keywords": [
+    "static",
+    "render",
+    "fraud-alert"
+  ],
+  "author": "",
+  "license": "ISC"
+}
